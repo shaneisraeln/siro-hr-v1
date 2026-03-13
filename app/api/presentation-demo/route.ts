@@ -8,7 +8,12 @@ export async function POST() {
   try {
     console.log('🎯 PRESENTATION DEMO: Complete HR Dashboard + Twilio Integration');
     
-    const demo = {
+    const demo: {
+      title: string;
+      timestamp: string;
+      steps: any[];
+      summary: any;
+    } = {
       title: "HR Dashboard with Procrastination Detection & Twilio Voice Calls",
       timestamp: new Date().toISOString(),
       steps: [],
@@ -107,7 +112,7 @@ export async function POST() {
         employeesMonitored: monitoringResult.rows.length,
         procrastinatingEmployees: procrastinatingEmployees.length,
         threshold: "10 minutes inactivity",
-        employees: monitoringResult.rows.map(emp => ({
+        employees: monitoringResult.rows.map((emp: any) => ({
           name: emp.name,
           minutesInactive: Math.round((Date.now() - parseInt(emp.updated_at)) / (1000 * 60)),
           needsCall: (Date.now() - parseInt(emp.updated_at)) / (1000 * 60) >= 10
@@ -178,7 +183,7 @@ export async function POST() {
         employeesVisible: hrData.length,
         realTimeData: true,
         mobileSync: true,
-        employees: hrData.map(emp => ({
+        employees: hrData.map((emp: any) => ({
           name: emp.name,
           email: emp.email,
           status: emp.status,

@@ -5,7 +5,10 @@ export async function POST() {
   try {
     console.log('🎭 Starting comprehensive procrastination detection and calling demo...');
     
-    const results = {
+    const results: {
+      steps: any[];
+      callResults: any[];
+    } = {
       steps: [],
       callResults: []
     };

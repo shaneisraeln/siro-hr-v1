@@ -18,6 +18,7 @@ import { LogOut, Bell } from 'lucide-react';
 import ApiDebugPanel from '@/components/ApiDebugPanel';
 import FirmNameChecker from '@/components/FirmNameChecker';
 import EmployeeManager from '@/components/EmployeeManager';
+import MobileIntegration from '@/components/MobileIntegration';
 import DatabaseStatus from '@/components/DatabaseStatus';
 import QuickSetup from '@/components/QuickSetup';
 import ProcrastinationDashboard from '@/components/ProcrastinationDashboard';

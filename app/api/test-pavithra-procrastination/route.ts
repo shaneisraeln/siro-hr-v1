@@ -8,7 +8,10 @@ export async function POST() {
   try {
     console.log('🎭 Testing Pavithra procrastination detection and calling...');
     
-    const results = {
+    const results: {
+      steps: any[];
+      finalResult: any;
+    } = {
       steps: [],
       finalResult: {}
     };

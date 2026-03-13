@@ -34,7 +34,7 @@ export async function GET(request: NextRequest) {
     const employees = await getEmployeesByFirm(firmName);
     
     // Convert to API format
-    const apiEmployees = employees.map(emp => ({
+    const apiEmployees = employees.map((emp: any) => ({
       id: emp.id,
       name: emp.name,
       email: emp.email,
